@@ -140,4 +140,9 @@ public class ListaEncadeada<T> implements ILista<T> {
 		}
 		return auxiliar;
 	}
+	
+	@Override
+	public void clean() {
+		primeiro = null;
+	}
 }
